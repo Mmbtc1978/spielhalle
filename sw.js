@@ -1,5 +1,5 @@
 /* Offline-Cache der Spielhalle. Bei Änderungen an der App die Versionsnummer erhöhen. */
-const VERSION = 'spielhalle-v1';
+const VERSION = 'spielhalle-v2';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable.png'];
 
 self.addEventListener('install', e => {
